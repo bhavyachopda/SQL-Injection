@@ -1,8 +1,7 @@
 <?php
-// Database config
 $servername = "localhost";
-$username = "root"; // XAMPP default
-$password = "";     // XAMPP default
+$username = "root";
+$password = "";    
 $dbname = "search_demo";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
@@ -11,13 +10,12 @@ if ($conn->connect_error) { die("DB Connection Failed: " . $conn->connect_error)
 $search = $_POST['search'] ?? "";
 $mode   = $_POST['mode'] ?? "secure";
 
-// ---- LOGGING ----
+
 $logFile = "logs.txt";
 file_put_contents($logFile, "[".date("Y-m-d H:i:s")."] Mode: ".$mode." | Query: ".$search."\n", FILE_APPEND);
 
-// ---- SEARCH ----
+
 if ($mode === "secure") {
-    // Secure search (Prepared Statement ✅)
     $sql = "SELECT id, name, email FROM users WHERE name LIKE ?";
     $stmt = $conn->prepare($sql);
     $searchTerm = "%".$search."%";
@@ -26,7 +24,7 @@ if ($mode === "secure") {
     $result = $stmt->get_result();
     $secure = true;
 } else {
-    // Insecure search (Vulnerable ❌)
+    
     $sql = "SELECT id, name, email FROM users WHERE name LIKE '%$search%'";
     $result = $conn->query($sql);
     $secure = false;
