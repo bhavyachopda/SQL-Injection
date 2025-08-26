@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Search</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .search-box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 400px;
+    }
+    .search-box h2 { margin-bottom: 20px; color: #333; }
+    input[type="text"], select {
+      width: 85%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      margin-bottom: 15px;
+    }
+    input[type="submit"] {
+      background: #6200ea;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    input[type="submit"]:hover { background: #3700b3; }
+    .links { margin-top: 20px; }
+    .links a { text-decoration: none; color: #6200ea; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="search-box">
+    <h2>Search Users</h2>
+    <form action="search.php" method="POST">
+      <input type="text" name="search" placeholder="Enter name..." required><br>
+      
+      <select name="mode" required>
+        <option value="secure">🔒 Secure Search</option>
+        <option value="unsecure">⚠️ Unsecure Search</option>
+      </select><br>
+      
+      <input type="submit" value="Search">
+    </form>
+
+    <div class="links">
+      <a href="logs.txt" target="_blank">View Logs</a>
+    </div>
+  </div>
+</body>
+</html>

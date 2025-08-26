@@ -1,0 +1,20 @@
+
+[2025-08-18 17:54:56] Mode: unsecure | Query: ' OR '1'='1
+[2025-08-18 18:07:17] Mode: secure | Query: bob
+[2025-08-18 18:46:18] Mode: secure | Query: ' OR '1'='1
+[2025-08-18 18:46:29] Mode: unsecure | Query: ' OR '1'='1
+[2025-08-21 11:13:11] Mode: secure | Query: bob
+[2025-08-21 11:13:27] Mode: unsecure | Query: helloooo
+[2025-08-21 11:14:00] Mode: unsecure | Query: ' OR '1'='1
+[2025-08-21 11:14:23] Mode: secure | Query: '=' 'or'
+[2025-08-21 11:14:37] Mode: unsecure | Query: '=' 'or'
+[2025-08-21 11:23:58] Mode: unsecure | Query: "OR 1=1"
+[2025-08-21 11:28:22] IP: ::1 | Mode: unsecure | Input: "OR 1=1"
+[2025-08-21 11:31:11] IP: ::1 | Mode: unsecure | Query: ' OR '1'='1
+[2025-08-21 11:32:06] Mode: unsecure | Query: ' OR '1'='1
+[2025-08-21 11:34:36] Mode: unsecure | IP: ::1 | Query: laptop
+[2025-08-26 04:41:41] Mode: secure | Query: ' OR '1'='1
+[2025-08-26 04:42:28] Mode: unsecure | Query: ' OR '1'='1
+[2025-08-26 04:43:05] Mode: secure | Query: alice
+[2025-08-26 04:43:23] Mode: unsecure | Query: alice
+[2025-08-26 04:43:39] Mode: unsecure | Query: alice
